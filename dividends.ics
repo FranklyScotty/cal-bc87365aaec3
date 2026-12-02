@@ -1,4 +1,64 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270212
+DESCRIPTION:AAPL ex-dividend date (estimated from payment history). Last dividend per share: $0.27.
+SUMMARY:AAPL ex-dividend ($0.27\, est.)
+UID:AAPL-2027-02-12@dividends
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270519
+DESCRIPTION:MSFT ex-dividend date (estimated from payment history). Last dividend per share: $0.98.
+SUMMARY:MSFT ex-dividend ($0.98\, est.)
+UID:MSFT-2027-05-19@dividends
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270219
+DESCRIPTION:MSFT ex-dividend date (estimated from payment history). Last dividend per share: $0.98.
+SUMMARY:MSFT ex-dividend ($0.98\, est.)
+UID:MSFT-2027-02-19@dividends
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261230
+DESCRIPTION:O ex-dividend date (estimated from payment history). Last dividend per share: $0.274.
+SUMMARY:O ex-dividend ($0.274\, est.)
+UID:O-2026-12-30@dividends
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270228
+DESCRIPTION:O ex-dividend date (estimated from payment history). Last dividend per share: $0.274.
+SUMMARY:O ex-dividend ($0.274\, est.)
+UID:O-2027-02-28@dividends
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270530
+DESCRIPTION:O ex-dividend date (estimated from payment history). Last dividend per share: $0.274.
+SUMMARY:O ex-dividend ($0.274\, est.)
+UID:O-2027-05-30@dividends
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270430
+DESCRIPTION:O ex-dividend date (estimated from payment history). Last dividend per share: $0.274.
+SUMMARY:O ex-dividend ($0.274\, est.)
+UID:O-2027-04-30@dividends
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270330
+DESCRIPTION:O ex-dividend date (estimated from payment history). Last dividend per share: $0.274.
+SUMMARY:O ex-dividend ($0.274\, est.)
+UID:O-2027-03-30@dividends
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270130
+DESCRIPTION:O ex-dividend date (estimated from payment history). Last dividend per share: $0.274.
+SUMMARY:O ex-dividend ($0.274\, est.)
+UID:O-2027-01-30@dividends
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270512
+DESCRIPTION:AAPL ex-dividend date (estimated from payment history). Last dividend per share: $0.27.
+SUMMARY:AAPL ex-dividend ($0.27\, est.)
+UID:AAPL-2027-05-12@dividends
+END:VEVENT
 END:VCALENDAR
