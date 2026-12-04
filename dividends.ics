@@ -8,16 +8,16 @@ SUMMARY:AAPL ex-dividend ($0.27\, est.)
 UID:AAPL-2027-02-12@dividends
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270130
+DESCRIPTION:ORC ex-dividend date (estimated from payment history). Last dividend per share: $0.1.
+SUMMARY:ORC ex-dividend ($0.1\, est.)
+UID:ORC-2027-01-30@dividends
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270519
 DESCRIPTION:MSFT ex-dividend date (estimated from payment history). Last dividend per share: $0.98.
 SUMMARY:MSFT ex-dividend ($0.98\, est.)
 UID:MSFT-2027-05-19@dividends
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270219
-DESCRIPTION:MSFT ex-dividend date (estimated from payment history). Last dividend per share: $0.98.
-SUMMARY:MSFT ex-dividend ($0.98\, est.)
-UID:MSFT-2027-02-19@dividends
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261230
@@ -26,16 +26,16 @@ SUMMARY:O ex-dividend ($0.274\, est.)
 UID:O-2026-12-30@dividends
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270228
-DESCRIPTION:O ex-dividend date (estimated from payment history). Last dividend per share: $0.274.
-SUMMARY:O ex-dividend ($0.274\, est.)
-UID:O-2027-02-28@dividends
+DTSTART;VALUE=DATE:20261218
+DESCRIPTION:SPY ex-dividend date (estimated from payment history). Last dividend per share: $1.889.
+SUMMARY:SPY ex-dividend ($1.889\, est.)
+UID:SPY-2026-12-18@dividends
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270530
-DESCRIPTION:O ex-dividend date (estimated from payment history). Last dividend per share: $0.274.
-SUMMARY:O ex-dividend ($0.274\, est.)
-UID:O-2027-05-30@dividends
+DTSTART;VALUE=DATE:20270301
+DESCRIPTION:KO ex-dividend date (estimated from payment history). Last dividend per share: $0.53.
+SUMMARY:KO ex-dividend ($0.53\, est.)
+UID:KO-2027-03-01@dividends
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270430
@@ -44,10 +44,106 @@ SUMMARY:O ex-dividend ($0.274\, est.)
 UID:O-2027-04-30@dividends
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261230
+DESCRIPTION:ORC ex-dividend date (estimated from payment history). Last dividend per share: $0.1.
+SUMMARY:ORC ex-dividend ($0.1\, est.)
+UID:ORC-2026-12-30@dividends
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270430
+DESCRIPTION:ORC ex-dividend date (estimated from payment history). Last dividend per share: $0.1.
+SUMMARY:ORC ex-dividend ($0.1\, est.)
+UID:ORC-2027-04-30@dividends
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270512
+DESCRIPTION:AAPL ex-dividend date (estimated from payment history). Last dividend per share: $0.27.
+SUMMARY:AAPL ex-dividend ($0.27\, est.)
+UID:AAPL-2027-05-12@dividends
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261215
+DESCRIPTION:ARCC ex-dividend date (confirmed). Last dividend per share: $0.48.
+SUMMARY:ARCC ex-dividend ($0.48)
+UID:ARCC-2026-12-15@dividends
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270601
+DESCRIPTION:KO ex-dividend date (estimated from payment history). Last dividend per share: $0.53.
+SUMMARY:KO ex-dividend ($0.53\, est.)
+UID:KO-2027-06-01@dividends
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270330
 DESCRIPTION:O ex-dividend date (estimated from payment history). Last dividend per share: $0.274.
 SUMMARY:O ex-dividend ($0.274\, est.)
 UID:O-2027-03-30@dividends
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270318
+DESCRIPTION:SPY ex-dividend date (estimated from payment history). Last dividend per share: $1.889.
+SUMMARY:SPY ex-dividend ($1.889\, est.)
+UID:SPY-2027-03-18@dividends
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270330
+DESCRIPTION:ORC ex-dividend date (estimated from payment history). Last dividend per share: $0.1.
+SUMMARY:ORC ex-dividend ($0.1\, est.)
+UID:ORC-2027-03-30@dividends
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270202
+DESCRIPTION:ALLY ex-dividend date (estimated from payment history). Last dividend per share: $0.35.
+SUMMARY:ALLY ex-dividend ($0.35\, est.)
+UID:ALLY-2027-02-02@dividends
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270216
+DESCRIPTION:SO ex-dividend date (estimated from payment history). Last dividend per share: $0.76.
+SUMMARY:SO ex-dividend ($0.76\, est.)
+UID:SO-2027-02-16@dividends
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270228
+DESCRIPTION:O ex-dividend date (estimated from payment history). Last dividend per share: $0.274.
+SUMMARY:O ex-dividend ($0.274\, est.)
+UID:O-2027-02-28@dividends
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270315
+DESCRIPTION:ARCC ex-dividend date (estimated from payment history). Last dividend per share: $0.48.
+SUMMARY:ARCC ex-dividend ($0.48\, est.)
+UID:ARCC-2027-03-15@dividends
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270228
+DESCRIPTION:ORC ex-dividend date (estimated from payment history). Last dividend per share: $0.1.
+SUMMARY:ORC ex-dividend ($0.1\, est.)
+UID:ORC-2027-02-28@dividends
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270502
+DESCRIPTION:ALLY ex-dividend date (estimated from payment history). Last dividend per share: $0.35.
+SUMMARY:ALLY ex-dividend ($0.35\, est.)
+UID:ALLY-2027-05-02@dividends
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270516
+DESCRIPTION:SO ex-dividend date (estimated from payment history). Last dividend per share: $0.76.
+SUMMARY:SO ex-dividend ($0.76\, est.)
+UID:SO-2027-05-16@dividends
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270219
+DESCRIPTION:MSFT ex-dividend date (estimated from payment history). Last dividend per share: $0.98.
+SUMMARY:MSFT ex-dividend ($0.98\, est.)
+UID:MSFT-2027-02-19@dividends
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270530
+DESCRIPTION:O ex-dividend date (estimated from payment history). Last dividend per share: $0.274.
+SUMMARY:O ex-dividend ($0.274\, est.)
+UID:O-2027-05-30@dividends
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270130
@@ -56,9 +152,9 @@ SUMMARY:O ex-dividend ($0.274\, est.)
 UID:O-2027-01-30@dividends
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270512
-DESCRIPTION:AAPL ex-dividend date (estimated from payment history). Last dividend per share: $0.27.
-SUMMARY:AAPL ex-dividend ($0.27\, est.)
-UID:AAPL-2027-05-12@dividends
+DTSTART;VALUE=DATE:20270530
+DESCRIPTION:ORC ex-dividend date (estimated from payment history). Last dividend per share: $0.1.
+SUMMARY:ORC ex-dividend ($0.1\, est.)
+UID:ORC-2027-05-30@dividends
 END:VEVENT
 END:VCALENDAR
