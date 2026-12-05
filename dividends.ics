@@ -14,10 +14,10 @@ SUMMARY:ORC ex-dividend ($0.1\, est.)
 UID:ORC-2027-01-30@dividends
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270519
+DTSTART;VALUE=DATE:20270518
 DESCRIPTION:MSFT ex-dividend date (estimated from payment history). Last dividend per share: $0.98.
 SUMMARY:MSFT ex-dividend ($0.98\, est.)
-UID:MSFT-2027-05-19@dividends
+UID:MSFT-2027-05-18@dividends
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261230
@@ -134,10 +134,10 @@ SUMMARY:SO ex-dividend ($0.76\, est.)
 UID:SO-2027-05-16@dividends
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270219
-DESCRIPTION:MSFT ex-dividend date (estimated from payment history). Last dividend per share: $0.98.
-SUMMARY:MSFT ex-dividend ($0.98\, est.)
-UID:MSFT-2027-02-19@dividends
+DTSTART;VALUE=DATE:20270218
+DESCRIPTION:MSFT ex-dividend date (confirmed). Last dividend per share: $0.98.
+SUMMARY:MSFT ex-dividend ($0.98)
+UID:MSFT-2027-02-18@dividends
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270530
