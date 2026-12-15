@@ -68,6 +68,12 @@ SUMMARY:ARCC ex-dividend ($0.48)
 UID:ARCC-2026-12-15@dividends
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270415
+DESCRIPTION:ARCC ex-dividend date (estimated from payment history). Last dividend per share: $0.48.
+SUMMARY:ARCC ex-dividend ($0.48\, est.)
+UID:ARCC-2027-04-15@dividends
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270601
 DESCRIPTION:KO ex-dividend date (estimated from payment history). Last dividend per share: $0.53.
 SUMMARY:KO ex-dividend ($0.53\, est.)
@@ -108,12 +114,6 @@ DTSTART;VALUE=DATE:20270228
 DESCRIPTION:O ex-dividend date (estimated from payment history). Last dividend per share: $0.274.
 SUMMARY:O ex-dividend ($0.274\, est.)
 UID:O-2027-02-28@dividends
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270315
-DESCRIPTION:ARCC ex-dividend date (estimated from payment history). Last dividend per share: $0.48.
-SUMMARY:ARCC ex-dividend ($0.48\, est.)
-UID:ARCC-2027-03-15@dividends
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270228
