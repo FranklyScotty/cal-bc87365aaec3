@@ -62,12 +62,6 @@ SUMMARY:AAPL ex-dividend ($0.27\, est.)
 UID:AAPL-2027-05-12@dividends
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261215
-DESCRIPTION:ARCC ex-dividend date (confirmed). Last dividend per share: $0.48.
-SUMMARY:ARCC ex-dividend ($0.48)
-UID:ARCC-2026-12-15@dividends
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270415
 DESCRIPTION:ARCC ex-dividend date (estimated from payment history). Last dividend per share: $0.48.
 SUMMARY:ARCC ex-dividend ($0.48\, est.)
