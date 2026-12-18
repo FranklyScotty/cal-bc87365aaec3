@@ -110,6 +110,12 @@ SUMMARY:ARCC ex-dividend ($0.48\, est.)
 UID:ARCC-2027-03-15@dividends
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270618
+DESCRIPTION:SPY ex-dividend date (estimated from payment history). Last dividend per share: $1.889.
+SUMMARY:SPY ex-dividend ($1.889\, est.)
+UID:SPY-2027-06-18@dividends
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270228
 DESCRIPTION:ORC ex-dividend date (estimated from payment history). Last dividend per share: $0.1.
 SUMMARY:ORC ex-dividend ($0.1\, est.)
